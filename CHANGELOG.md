@@ -96,8 +96,8 @@ Query side only: reference runs are unchanged.
 
 Output files and columns changed throughout; see
 [docs/guides/MIGRATION_v1_to_v2.md](docs/guides/MIGRATION_v1_to_v2.md) for a
-file-by-file and column-by-column map. Item IDs refer to the v2.0.0 release
-plan (`docs/plans/2026-09-30-v2.0.0-release-plan.md`).
+file-by-file and column-by-column map. Item IDs (P0-1 and so on) are the
+release's internal work-item numbers.
 
 ### Added
 - `run_provenance.json`: the full resolved configuration (including `--singleton-distance`), the values the run applied, tool versions, seeds, input md5 and row count, an optional `--download-date`, warnings and the run status (P0-1).

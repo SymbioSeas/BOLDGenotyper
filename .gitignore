@@ -84,6 +84,15 @@ paper.bib
 memory/
 docs/guides/BENCHMARKING_QUICKSTART.md
 
+# AI-assistant working files: plans, specs, session notes and settings (local only, never public)
+.claude/
+.superpowers/
+.worktrees/
+docs/plans/
+docs/superpowers/
+CLAUDE.md
+CLAUDE.local.md
+
 # Benchmarking and analysis scripts (local work in progress)
 benchmarking/
 scripts/
